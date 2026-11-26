@@ -1,6 +1,8 @@
 """Entry for make.fun: The Excuse That Almost Works.
 
 Writes one hurried, almost-believable excuse text to entry.txt.
+
+Kept to 20 words so it reads like a real text sent in a rush.
 """
 import os
 
